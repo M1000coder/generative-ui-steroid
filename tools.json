@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Tokens per screen",
+  "unit": "tokens",
+  "fields": [
+   {
+    "label": "Components",
+    "default": 14.0
+   },
+   {
+    "label": "Tokens per component",
+    "default": 220.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Screen generation cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Screen tokens",
+    "default": 3080.0
+   },
+   {
+    "label": "Price per 1M (\u20ac)",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/1000000*b"
+ },
+ {
+  "name": "Render wait",
+  "unit": "seconds",
+  "fields": [
+   {
+    "label": "Screen tokens",
+    "default": 3080.0
+   },
+   {
+    "label": "Streaming tok/s",
+    "default": 90.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Screens per session",
+  "unit": "screens",
+  "fields": [
+   {
+    "label": "Session minutes",
+    "default": 25.0
+   },
+   {
+    "label": "Seconds per screen",
+    "default": 34.0
+   }
+  ],
+  "expr": "a*60/b"
+ },
+ {
+  "name": "Component reuse",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Reused components",
+    "default": 96.0
+   },
+   {
+    "label": "Total components",
+    "default": 140.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Accessibility pass rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Checks passed",
+    "default": 47.0
+   },
+   {
+    "label": "Checks total",
+    "default": 50.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Layout shift budget left",
+  "unit": "score",
+  "fields": [
+   {
+    "label": "Budget",
+    "default": 0.1
+   },
+   {
+    "label": "Measured shift",
+    "default": 0.04
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Design token coverage",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Styled with tokens",
+    "default": 128.0
+   },
+   {
+    "label": "Total elements",
+    "default": 140.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Fallback rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Fallback screens",
+    "default": 6.0
+   },
+   {
+    "label": "Total screens",
+    "default": 120.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Monthly generation cost",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Screens per day",
+    "default": 800.0
+   },
+   {
+    "label": "Cost per screen (\u20ac)",
+    "default": 0.009
+   },
+   {
+    "label": "Days",
+    "default": 30.0
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Variant test sample",
+  "unit": "users",
+  "fields": [
+   {
+    "label": "Baseline conversion (%)",
+    "default": 12.0
+   },
+   {
+    "label": "Users per variant",
+    "default": 400.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Payload per screen",
+  "unit": "KB",
+  "fields": [
+   {
+    "label": "Components",
+    "default": 14.0
+   },
+   {
+    "label": "KB per component",
+    "default": 3.5
+   }
+  ],
+  "expr": "a*b"
+ }
+]
